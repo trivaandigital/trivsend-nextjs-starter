@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; --fg: #111; --bg: #fff; --muted: #666; --line: #ddd; --accent: #2f5bea; }
+@media (prefers-color-scheme: dark) { :root { --fg: #eee; --bg: #111; --muted: #aaa; --line: #333; --accent: #7d9bff; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+main { max-width: 34rem; margin: 0 auto; padding: 3rem 1rem; }
+h1 { font-size: 1.6rem; margin: 0 0 0.5rem; }
+p.lead { color: var(--muted); margin: 0 0 2rem; }
+form { display: grid; gap: 1rem; }
+label { display: grid; gap: 0.35rem; font-weight: 600; }
+input, textarea { font: inherit; padding: 0.6rem 0.7rem; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; }
+textarea { min-height: 8rem; resize: vertical; }
+button { font: inherit; font-weight: 600; padding: 0.7rem 1rem; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: 0.6; cursor: default; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.status { margin: 0; }
+.status.error { color: #d33; }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; }
+a { color: var(--accent); }
